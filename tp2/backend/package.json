@@ -1,0 +1,16 @@
+{
+  "name": "femmes-espoir-tp2-backend",
+  "version": "2.0.0",
+  "description": "API Caisse Sociale Femmes Espoir — Sprint 2 (RM-01 a RM-08, AI Dev Factory)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
